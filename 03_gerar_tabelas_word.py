@@ -143,7 +143,7 @@ for r_i, (rotulo, chave) in enumerate(linhas_t1, start=1):
                 c.paragraphs[0].runs[0].bold = True
 
 estilizar_tabela_ress(t1, [WD_ALIGN_PARAGRAPH.LEFT, WD_ALIGN_PARAGRAPH.RIGHT, WD_ALIGN_PARAGRAPH.RIGHT, WD_ALIGN_PARAGRAPH.RIGHT, WD_ALIGN_PARAGRAPH.RIGHT])
-adicionar_nota("Nota: Epilepsia corresponde aos códigos G40–G41 e Doenças cerebrovasculares aos códigos I60–I69 da CID-10. Fonte: Sistema de Informações Hospitalares do Sistema Único de Saúde (SIH/SUS).")
+adicionar_nota("Nota: Epilepsia corresponde aos códigos G40–G41 e Doenças cerebrovasculares aos códigos G45, I63–I69 da CID-10. Fonte: Sistema de Informações Hospitalares do Sistema Único de Saúde (SIH/SUS).")
 
 # ==============================================================================
 # TABELAS 2 E 3: TENDÊNCIA TEMPORAL (PRAIS-WINSTEN)
@@ -182,7 +182,7 @@ criar_tabela_tendencia(
 
 criar_tabela_tendencia(
     "Tabela_Tendencia_Doencas_Cerebrovasculares.csv",
-    "Tabela 3. Taxas de internação e tendência temporal por doenças cerebrovasculares (CID-10: I60–I69), segundo abrangência geográfica e período. Brasil, 2010–2024"
+    "Tabela 3. Taxas de internação e tendência temporal por doenças cerebrovasculares (CID-10: G45, I63–I69), segundo abrangência geográfica e período. Brasil, 2010–2024"
 )
 
 saida_docx = os.path.join(PASTA_SAIDA, "Tabelas_Manuscrito_RESS.docx")

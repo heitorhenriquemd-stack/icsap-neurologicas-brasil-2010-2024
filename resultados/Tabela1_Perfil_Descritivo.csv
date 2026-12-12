@@ -10,14 +10,14 @@ Epilepsia (G40-G41);Região: 5 Região Centro-Oeste;65979;8,2
 Epilepsia (G40-G41);Faixa Etária: 0 a 19 anos;356417;44,5
 Epilepsia (G40-G41);Faixa Etária: 20 a 59 anos;303227;37,8
 Epilepsia (G40-G41);Faixa Etária: 60 anos e mais;141696;17,7
-Doenças Cerebrovasculares (I60-I69);Total Brasil (2010-2024);3297318;100,0
-Doenças Cerebrovasculares (I60-I69);Sexo: Masc;1711515;51,9
-Doenças Cerebrovasculares (I60-I69);Sexo: Fem;1585803;48,1
-Doenças Cerebrovasculares (I60-I69);Região: 1 Região Norte;180941;5,5
-Doenças Cerebrovasculares (I60-I69);Região: 2 Região Nordeste;869028;26,4
-Doenças Cerebrovasculares (I60-I69);Região: 3 Região Sudeste;1420219;43,1
-Doenças Cerebrovasculares (I60-I69);Região: 4 Região Sul;615841;18,7
-Doenças Cerebrovasculares (I60-I69);Região: 5 Região Centro-Oeste;211289;6,4
-Doenças Cerebrovasculares (I60-I69);Faixa Etária: 0 a 19 anos;34447;1,0
-Doenças Cerebrovasculares (I60-I69);Faixa Etária: 20 a 59 anos;1038161;31,5
-Doenças Cerebrovasculares (I60-I69);Faixa Etária: 60 anos e mais;2224709;67,5
+Doenças Cerebrovasculares (G45, I63–I69);Total Brasil (2010-2024);3173638;100,0
+Doenças Cerebrovasculares (G45, I63–I69);Sexo: Masc;1647604;51,9
+Doenças Cerebrovasculares (G45, I63–I69);Sexo: Fem;1526034;48,1
+Doenças Cerebrovasculares (G45, I63–I69);Região: 1 Região Norte;178625;5,6
+Doenças Cerebrovasculares (G45, I63–I69);Região: 2 Região Nordeste;821959;25,9
+Doenças Cerebrovasculares (G45, I63–I69);Região: 3 Região Sudeste;1348521;42,5
+Doenças Cerebrovasculares (G45, I63–I69);Região: 4 Região Sul;626101;19,7
+Doenças Cerebrovasculares (G45, I63–I69);Região: 5 Região Centro-Oeste;198432;6,3
+Doenças Cerebrovasculares (G45, I63–I69);Faixa Etária: 0 a 19 anos;22408;0,7
+Doenças Cerebrovasculares (G45, I63–I69);Faixa Etária: 20 a 59 anos;913423;28,8
+Doenças Cerebrovasculares (G45, I63–I69);Faixa Etária: 60 anos e mais;2237806;70,5

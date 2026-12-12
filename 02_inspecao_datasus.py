@@ -227,7 +227,7 @@ def gerar_tabela1():
     linhas = []
     for nome, df_r, df_s, df_i in [
         ("Epilepsia (G40-G41)", ep_reg, ep_sex, ep_ida),
-        ("Doenças Cerebrovasculares (I60-I69)", avc_reg, avc_sex, avc_ida)
+        ("Doenças Cerebrovasculares (G45, I63–I69)", avc_reg, avc_sex, avc_ida)
     ]:
         total_geral = df_r[ANOS].values.sum()
         linhas.append({"Grupo": nome, "Variável": "Total Brasil (2010-2024)", "N": int(total_geral), "%": 100.0})
@@ -301,7 +301,7 @@ fig, axes = plt.subplots(1, 2, figsize=(15, 5.6), dpi=300)
 
 for ax, df_t, titulo in [
     (axes[0], taxas_ep, "A) Epilepsia (CID-10: G40–G41)"),
-    (axes[1], taxas_avc, "B) Doenças Cerebrovasculares (CID-10: I60–I69)")
+    (axes[1], taxas_avc, "B) Doenças Cerebrovasculares (CID-10: G45, I63–I69)")
 ]:
     ax.axvspan(2019.5, 2021.5, color="#e2e8f0", alpha=0.65, label="Período COVID-19 (2020–2021)")
     

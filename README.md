@@ -1,6 +1,6 @@
 # Internações por condições sensíveis à atenção primária de causas neurológicas (Brasil, 2010–2024)
 
-Repositório de dados agregados e scripts em Python utilizados na análise de série temporal das internações por epilepsia (CID-10: G40–G41) e doenças cerebrovasculares (CID-10: I60–I69) no Sistema Único de Saúde (SIH/SUS).
+Repositório de dados agregados e scripts em Python utilizados na análise de série temporal das internações por epilepsia (CID-10: G40–G41) e doenças cerebrovasculares (CID-10: G45, I63–I69) no Sistema Único de Saúde (SIH/SUS).
 
 ## Estrutura do repositório
 - `dados_brutos/`: arquivos CSV extraídos via TabNet/DATASUS (SIH/SUS e projeções populacionais IBGE).
